@@ -33,9 +33,9 @@ El código se relaciona con el diagrama de flujo elaborado en el Aprendizaje Aut
 
 ## Ejecución del programa
 
-Para ejecutar el programa se debe abrir el archivo `JUEGO.py` y correrlo con Python.
+Para ejecutar el programa se debe abrir el archivo `main.py` y correrlo con Python.
 
 Comando de ejecución:
 
 ```bash
-python JUEGO.py
+python main.py
